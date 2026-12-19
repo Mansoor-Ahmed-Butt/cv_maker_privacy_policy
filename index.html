@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI CV Studio: craft your career story</title>
+<meta name="description" content="Import a PDF or build from scratch, then export ATS-ready resumes with AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="glow" id="glow" aria-hidden="true"></div>
+<header id="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/splash.png" alt="">AI CV Studio</a>
+  <nav><a href="#features">Features</a><a href="#screens">Screens</a><a href="#privacy">Privacy</a><a class="btn primary" href="#download" style="min-height:42px;padding:0 20px">Download</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1 class="rv">Craft your <span>career story.</span></h1>
+    <p class="rv" style="--d:.1s">Import a PDF or build from scratch, then export ATS-ready resumes.</p>
+    <div class="actions rv" style="--d:.2s"><a class="btn primary" href="#download">Get the app</a><a class="btn" href="#features">See what it does</a></div>
+  </div>
+  <div class="stage rv" style="--d:.2s"><div class="tilt" id="tilt">
+    <img class="shot a" src="assets/saved.png" alt="Saved resumes screen with progress for each draft">
+    <img class="shot b" src="assets/home.png" alt="Executive Studio home screen with Import CV and Build New">
+    <img class="shot c" src="assets/profile.png" alt="Career profile screen with profile strength">
+  </div></div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="head rv"><h2>Everything a resume needs.</h2><p>Four tools, one workspace, all on your phone.</p></div>
+  <div class="features">
+    <article class="card rv"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 17v-6m-3 3 3-3 3 3"/></svg><h3>PDF import</h3><p>Upload an existing CV and Gemini parses it into editable sections.</p></article>
+    <article class="card rv" style="--d:.1s"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><h3>16 templates</h3><p>Switch layouts any time. Your content stays, the design changes.</p></article>
+    <article class="card rv" style="--d:.2s"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><h3>Career Copilot</h3><p>Ask for better wording, then apply it straight to your draft.</p></article>
+    <article class="card rv"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Voice CV Studio</h3><p>Speak your experience. It becomes clean resume sections.</p></article>
+    <article class="card rv" style="--d:.1s"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 16V9m6 7V5m6 11v-4"/></svg><h3>Profile strength</h3><p>See which details are missing before you export.</p></article>
+    <article class="card rv" style="--d:.2s"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Private by design</h3><p>Resumes live on your device, not on our servers.</p></article>
+  </div>
+</div></section>
+
+<section id="screens" class="show"><div class="wrap">
+  <div>
+    <h2 class="rv">See it in your hand.</h2>
+    <div class="tabs rv" role="tablist" id="tabs">
+      <button class="tab" role="tab" aria-selected="true" data-i="0"><strong>Studio</strong>Import a CV or build a new one.<i></i></button>
+      <button class="tab" role="tab" aria-selected="false" data-i="1"><strong>My CVs</strong>Every draft with its completion level.<i></i></button>
+      <button class="tab" role="tab" aria-selected="false" data-i="2"><strong>Profile</strong>One career profile that feeds every resume.<i></i></button>
+    </div>
+  </div>
+  <div class="viewer rv" id="viewer">
+    <img class="on" src="assets/home.png" alt="Studio home screen">
+    <img src="assets/saved.png" alt="Saved resumes screen">
+    <img src="assets/profile.png" alt="Career profile screen">
+  </div>
+</div></section>
+
+<section id="privacy" class="privacy"><div class="wrap"><div class="box rv">
+  <div><h2>Your CV stays yours.</h2><p style="margin-top:16px">AI runs only when you ask it to.</p></div>
+  <ul>
+    <li>Resumes and profile are stored on your device.</li>
+    <li>Sensitive data sits in Android Keystore or iOS Keychain.</li>
+    <li>We never sell resume content or use it for ad targeting.</li>
+    <li><a href="privacy.html" style="color:var(--cyan)">Read the full privacy policy</a></li>
+  </ul>
+</div></div></section>
+
+<section id="download" class="cta"><div class="wrap">
+  <img class="rv" src="assets/splash.png" alt="AI CV Studio icon">
+  <h2 class="rv">Your next role starts here.</h2>
+  <a class="btn primary rv" href="#" aria-disabled="true">Get it on Google Play</a>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> AI CV Studio</span><span><a href="privacy.html">Privacy policy</a><a href="#top">Back to top</a></span></div></footer>
+<script src="index.js"></script>
+</body>
+</html>
